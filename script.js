@@ -90,3 +90,8 @@ const revealObserver = new IntersectionObserver(
 revealElements.forEach((element) => {
   revealObserver.observe(element);
 });
+
+const yearOutput = document.getElementById('currentYear');
+if (yearOutput) {
+  yearOutput.textContent = new Date().getFullYear();
+}
