@@ -2,6 +2,7 @@ const navToggle = document.getElementById('navToggle');
 const siteNav = document.getElementById('siteNav');
 const navLinks = document.querySelectorAll('.nav-link');
 const sections = document.querySelectorAll('main section[id]');
+const header = document.querySelector('.site-header');
 const contactForm = document.getElementById('contactForm');
 const toast = document.getElementById('toast');
 const revealElements = document.querySelectorAll('.reveal');
@@ -12,14 +13,33 @@ const activateNav = (id) => {
   });
 };
 
+const toggleHeaderScroll = () => {
+  if (!header) return;
+  header.classList.toggle('scrolled', window.scrollY > 24);
+};
+
 if (navToggle && siteNav) {
   navToggle.addEventListener('click', () => {
     siteNav.classList.toggle('open');
   });
 }
 
+window.addEventListener('scroll', toggleHeaderScroll);
+window.addEventListener('load', toggleHeaderScroll);
+
 navLinks.forEach((link) => {
-  link.addEventListener('click', () => {
+  link.addEventListener('click', (event) => {
+    const targetId = link.getAttribute('href');
+
+    if (targetId && targetId.startsWith('#')) {
+      event.preventDefault();
+      const targetSection = document.querySelector(targetId);
+
+      if (targetSection) {
+        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
     if (siteNav.classList.contains('open')) {
       siteNav.classList.remove('open');
     }

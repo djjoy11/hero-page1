@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Premium portfolio for a senior web and UI/UX developer with interactive design and motion-forward experience." />
     <title>Alex Rivera | Senior Web & UI/UX Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -13,12 +16,6 @@
         <div class="container header-inner">
           <a class="brand" href="#home">ALEX RIVERA</a>
 
-          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-
           <nav class="site-nav" id="siteNav">
             <a href="#home" class="nav-link">Home</a>
             <a href="#about" class="nav-link">About</a>
@@ -26,6 +23,15 @@
             <a href="#work" class="nav-link">Work</a>
             <a href="#contact" class="nav-link">Contact</a>
           </nav>
+
+          <div class="header-actions">
+            <a class="btn btn--secondary nav-cta" href="#contact">Work with me</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
         </div>
       </header>
 
@@ -36,14 +42,29 @@
           <div class="container hero-grid">
             <div class="hero-copy reveal">
               <p class="eyebrow">Senior Web & UI/UX Developer</p>
-              <h1>Premium digital products with elegant motion and purpose-driven UX.</h1>
+              <h1>Crafting premium digital products with elegant motion and intuitive UX.</h1>
               <p class="hero-text">
-                I partner with ambitious teams to craft polished websites, engaging web apps, and memorable brand experiences.
-                Fast, intentional, and designed to elevate every interaction.
+                I partner with ambitious teams to build polished websites, refined interfaces, and memorable brand experiences.
+                Every interaction is designed for clarity, speed, and long-term growth.
               </p>
               <div class="hero-actions">
                 <a class="btn btn--primary" href="#work">See Work</a>
-                <a class="btn btn--secondary" href="#contact">Start a Project</a>
+                <a class="btn btn--secondary" href="#contact">Book a Call</a>
+              </div>
+
+              <div class="hero-meta">
+                <div class="hero-meta-card">
+                  <span class="stat">8+</span>
+                  <p>Years experience</p>
+                </div>
+                <div class="hero-meta-card hero-meta-card--accent">
+                  <span class="stat">40+</span>
+                  <p>Projects launched</p>
+                </div>
+                <div class="hero-meta-card">
+                  <span class="stat">99%</span>
+                  <p>Satisfaction score</p>
+                </div>
               </div>
             </div>
 
@@ -188,7 +209,18 @@
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <p>© 2026 Alex Rivera. Premium web experiences crafted with care.</p>
+          <div>
+            <a class="brand footer-brand" href="#home">ALEX RIVERA</a>
+            <p>Premium web products, motion-led UI, and strategic digital experiences.</p>
+          </div>
+          <nav class="footer-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <p>© 2026 Alex Rivera. Crafted with care.</p>
         </div>
       </footer>
     </div>
